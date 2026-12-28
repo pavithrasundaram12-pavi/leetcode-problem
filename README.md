@@ -43,17 +43,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
 | ------- |
+| [0094-binary-tree-inorder-traversal](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Two Pointers
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0084-largest-rectangle-in-histogram) |
+| [0094-binary-tree-inorder-traversal](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0094-binary-tree-inorder-traversal) |
 | [1021-remove-outermost-parentheses](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/1021-remove-outermost-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/1096-brace-expansion-ii) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
