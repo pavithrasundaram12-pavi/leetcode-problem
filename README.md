@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0009-palindrome-number) |
+| [0319-bulb-switcher](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0319-bulb-switcher) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/3870-count-commas-in-range) |
@@ -290,4 +291,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2097-valid-arrangement-of-pairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
