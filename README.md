@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0058-length-of-last-word) |
+| [0091-decode-ways](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0091-decode-ways) |
 | [0208-implement-trie-prefix-tree](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0208-implement-trie-prefix-tree) |
 | [0940-distinct-subsequences-ii](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0940-distinct-subsequences-ii) |
 | [0966-vowel-spellchecker](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0966-vowel-spellchecker) |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0022-generate-parentheses) |
+| [0091-decode-ways](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0091-decode-ways) |
 | [0940-distinct-subsequences-ii](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/0940-distinct-subsequences-ii) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/pavithrasundaram12-pavi/leetcode-problem/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
